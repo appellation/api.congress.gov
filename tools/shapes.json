@@ -1,0 +1,626 @@
+[
+  {
+    "path": "/bill",
+    "resourceKey": "bills",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/bill/{congress}",
+    "resourceKey": "bills",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/bill/{congress}/{billType}",
+    "resourceKey": "bills",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/bill/{congress}/{billType}/{billNumber}",
+    "resourceKey": "bill",
+    "hasPagination": false,
+    "isArray": false
+  },
+  {
+    "path": "/bill/{congress}/{billType}/{billNumber}/actions",
+    "resourceKey": "actions",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/bill/{congress}/{billType}/{billNumber}/amendments",
+    "resourceKey": "amendments",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/bill/{congress}/{billType}/{billNumber}/committees",
+    "resourceKey": "committees",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/bill/{congress}/{billType}/{billNumber}/cosponsors",
+    "resourceKey": "cosponsors",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/bill/{congress}/{billType}/{billNumber}/relatedbills",
+    "resourceKey": "relatedBills",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/bill/{congress}/{billType}/{billNumber}/subjects",
+    "resourceKey": "subjects",
+    "hasPagination": true,
+    "isArray": false
+  },
+  {
+    "path": "/bill/{congress}/{billType}/{billNumber}/summaries",
+    "resourceKey": "summaries",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/bill/{congress}/{billType}/{billNumber}/text",
+    "resourceKey": "textVersions",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/bill/{congress}/{billType}/{billNumber}/titles",
+    "resourceKey": "titles",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/law/{congress}",
+    "resourceKey": "bills",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/law/{congress}/{lawType}",
+    "resourceKey": "bills",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/amendment",
+    "resourceKey": "amendments",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/amendment/{congress}",
+    "resourceKey": "amendments",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/amendment/{congress}/{amendmentType}",
+    "resourceKey": "amendments",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/amendment/{congress}/{amendmentType}/{amendmentNumber}",
+    "resourceKey": "amendment",
+    "hasPagination": false,
+    "isArray": false
+  },
+  {
+    "path": "/amendment/{congress}/{amendmentType}/{amendmentNumber}/actions",
+    "resourceKey": "actions",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/amendment/{congress}/{amendmentType}/{amendmentNumber}/cosponsors",
+    "resourceKey": "cosponsors",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/amendment/{congress}/{amendmentType}/{amendmentNumber}/amendments",
+    "resourceKey": "amendments",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/amendment/{congress}/{amendmentType}/{amendmentNumber}/text",
+    "resourceKey": "textVersions",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/summaries",
+    "resourceKey": "summaries",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/summaries/{congress}",
+    "resourceKey": "summaries",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/summaries/{congress}/{billType}",
+    "resourceKey": "summaries",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/congress",
+    "resourceKey": "congresses",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/congress/{congress}",
+    "resourceKey": "congress",
+    "hasPagination": false,
+    "isArray": false
+  },
+  {
+    "path": "/congress/current",
+    "resourceKey": "congress",
+    "hasPagination": false,
+    "isArray": false
+  },
+  {
+    "path": "/member",
+    "resourceKey": "members",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/member/{bioguideId}",
+    "resourceKey": "member",
+    "hasPagination": false,
+    "isArray": false
+  },
+  {
+    "path": "/member/{bioguideId}/sponsored-legislation",
+    "resourceKey": "sponsoredLegislation",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/member/{bioguideId}/cosponsored-legislation",
+    "resourceKey": "cosponsoredLegislation",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/member/congress/{congress}",
+    "resourceKey": "members",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/member/{stateCode}",
+    "resourceKey": "members",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/member/{stateCode}/{district}",
+    "resourceKey": "members",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/member/congress/{congress}/{stateCode}/{district}",
+    "resourceKey": "members",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/house-vote",
+    "resourceKey": "houseRollCallVotes",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/house-vote/{congress}",
+    "resourceKey": "houseRollCallVotes",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/house-vote/{congress}/{session}",
+    "resourceKey": "houseRollCallVotes",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/house-vote/{congress}/{session}/{voteNumber}",
+    "resourceKey": "houseRollCallVote",
+    "hasPagination": false,
+    "isArray": false
+  },
+  {
+    "path": "/house-vote/{congress}/{session}/{voteNumber}/members",
+    "resourceKey": "houseRollCallVoteMemberVotes",
+    "hasPagination": false,
+    "isArray": false
+  },
+  {
+    "path": "/committee",
+    "resourceKey": "committees",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/committee/{chamber}",
+    "resourceKey": "committees",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/committee/{congress}",
+    "resourceKey": "committees",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/committee/{congress}/{chamber}",
+    "resourceKey": "committees",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/committee/{chamber}/{committeeCode}",
+    "resourceKey": "committee",
+    "hasPagination": false,
+    "isArray": false
+  },
+  {
+    "path": "/committee/{congress}/{chamber}/{committeeCode}",
+    "resourceKey": "committee",
+    "hasPagination": false,
+    "isArray": false
+  },
+  {
+    "path": "/committee/{chamber}/{committeeCode}/bills",
+    "resourceKey": "committee-bills",
+    "hasPagination": true,
+    "isArray": false
+  },
+  {
+    "path": "/committee/{chamber}/{committeeCode}/reports",
+    "resourceKey": "reports",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/committee/{chamber}/{committeeCode}/nominations",
+    "resourceKey": "nominations",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/committee/{chamber}/{committeeCode}/house-communication",
+    "resourceKey": "houseCommunications",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/committee/{chamber}/{committeeCode}/senate-communication",
+    "resourceKey": "senateCommunications",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/committee-report",
+    "resourceKey": "reports",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/committee-report/{congress}",
+    "resourceKey": "reports",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/committee-report/{congress}/{reportType}",
+    "resourceKey": "reports",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/committee-report/{congress}/{reportType}/{reportNumber}",
+    "resourceKey": "committeeReports",
+    "hasPagination": false,
+    "isArray": true
+  },
+  {
+    "path": "/committee-report/{congress}/{reportType}/{reportNumber}/text",
+    "resourceKey": "text",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/committee-print",
+    "resourceKey": "committeePrints",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/committee-print/{congress}",
+    "resourceKey": "committeePrints",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/committee-print/{congress}/{chamber}",
+    "resourceKey": "committeePrints",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/committee-print/{congress}/{chamber}/{jacketNumber}",
+    "resourceKey": "committeePrint",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/committee-print/{congress}/{chamber}/{jacketNumber}/text",
+    "resourceKey": "text",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/committee-meeting",
+    "resourceKey": "committeeMeetings",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/committee-meeting/{congress}",
+    "resourceKey": "committeeMeetings",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/committee-meeting/{congress}/{chamber}",
+    "resourceKey": "committeeMeetings",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/committee-meeting/{congress}/{chamber}/{eventId}",
+    "resourceKey": "committeeMeeting",
+    "hasPagination": false,
+    "isArray": false
+  },
+  {
+    "path": "/hearing",
+    "resourceKey": "hearings",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/hearing/{congress}",
+    "resourceKey": "hearings",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/hearing/{congress}/{chamber}",
+    "resourceKey": "hearings",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/hearing/{congress}/{chamber}/{jacketNumber}",
+    "resourceKey": "hearing",
+    "hasPagination": false,
+    "isArray": false
+  },
+  {
+    "path": "/congressional-record",
+    "resourceKey": "Results",
+    "hasPagination": false,
+    "isArray": false
+  },
+  {
+    "path": "/daily-congressional-record",
+    "resourceKey": "dailyCongressionalRecord",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/daily-congressional-record/{volumeNumber}",
+    "resourceKey": "dailyCongressionalRecord",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/daily-congressional-record/{volumeNumber}/{issueNumber}",
+    "resourceKey": "issue",
+    "hasPagination": false,
+    "isArray": false
+  },
+  {
+    "path": "/daily-congressional-record/{volumeNumber}/{issueNumber}/articles",
+    "resourceKey": "articles",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/bound-congressional-record",
+    "resourceKey": "boundCongressionalRecord",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/bound-congressional-record/{year}/{month}/{day}",
+    "resourceKey": "boundCongressionalRecord",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/house-communication",
+    "resourceKey": "houseCommunications",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/house-communication/{congress}",
+    "resourceKey": "houseCommunications",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/house-communication/{congress}/{communicationType}",
+    "resourceKey": "houseCommunications",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/house-communication/{congress}/{communicationType}/{communicationNumber}",
+    "resourceKey": "houseCommunication",
+    "hasPagination": false,
+    "isArray": false
+  },
+  {
+    "path": "/house-requirement",
+    "resourceKey": "houseRequirements",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/house-requirement/{requirementNumber}",
+    "resourceKey": "houseRequirement",
+    "hasPagination": false,
+    "isArray": false
+  },
+  {
+    "path": "/house-requirement/{requirementNumber}/matching-communications",
+    "resourceKey": "matchingCommunications",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/senate-communication",
+    "resourceKey": "senateCommunications",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/senate-communication/{congress}",
+    "resourceKey": "senateCommunications",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/senate-communication/{congress}/{communicationType}",
+    "resourceKey": "senateCommunications",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/senate-communication/{congress}/{communicationType}/{communicationNumber}",
+    "resourceKey": "senateCommunication",
+    "hasPagination": false,
+    "isArray": false
+  },
+  {
+    "path": "/nomination",
+    "resourceKey": "nominations",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/nomination/{congress}",
+    "resourceKey": "nominations",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/nomination/{congress}/{nominationNumber}",
+    "resourceKey": "nomination",
+    "hasPagination": false,
+    "isArray": false
+  },
+  {
+    "path": "/nomination/{congress}/{nominationNumber}/{ordinal}",
+    "resourceKey": "nominees",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/nomination/{congress}/{nominationNumber}/actions",
+    "resourceKey": "actions",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/nomination/{congress}/{nominationNumber}/committees",
+    "resourceKey": "committees",
+    "hasPagination": false,
+    "isArray": true
+  },
+  {
+    "path": "/nomination/{congress}/{nominationNumber}/hearings",
+    "resourceKey": "hearings",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/crsreport",
+    "resourceKey": "CRSReports",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/treaty",
+    "resourceKey": "treaties",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/treaty/{congress}",
+    "resourceKey": "treaties",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/treaty/{congress}/{treatyNumber}",
+    "resourceKey": "treaty",
+    "hasPagination": false,
+    "isArray": true
+  },
+  {
+    "path": "/treaty/{congress}/{treatyNumber}/{treatySuffix}",
+    "resourceKey": "treaty",
+    "hasPagination": false,
+    "isArray": true
+  },
+  {
+    "path": "/treaty/{congress}/{treatyNumber}/actions",
+    "resourceKey": "actions",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/treaty/{congress}/{treatyNumber}/{treatySuffix}/actions",
+    "resourceKey": "actions",
+    "hasPagination": true,
+    "isArray": true
+  },
+  {
+    "path": "/treaty/{congress}/{treatyNumber}/committees",
+    "resourceKey": "treatyCommittees",
+    "hasPagination": false,
+    "isArray": true
+  }
+]
