@@ -3635,19 +3635,19 @@ components:
     AmendmentActions:
       type: array
       items:
-        - $ref: "#/components/schemas/amendmentActions"
+        $ref: "#/components/schemas/amendmentActions"
     AmendmentCosponsors:
       type: array
       items:
-        - $ref: "#/components/schemas/CoSponsor"
+        $ref: "#/components/schemas/CoSponsor"
     AmendmentAmendments:
       type: array
       items:
-        - $ref: "#/components/schemas/Amendment"
+        $ref: "#/components/schemas/Amendment"
     AmendmentText:
       type: array
       items:
-        - $ref: "#/components/schemas/textVersions"
+        $ref: "#/components/schemas/textVersions"
     summaryBill:
       type: object
       properties:
@@ -4647,10 +4647,6 @@ components:
           type: array
           items:
             $ref: "#/components/schemas/associatedBill"
-        nominations:
-          type: array
-        treaties:
-          type: array
     video:
       type: object
       properties:
@@ -4707,8 +4703,6 @@ components:
         eventid:
           type: string
           example: "115538"
-        hearingTranscript:
-          type: array
         location:
           type: object
           properties:
@@ -5413,10 +5407,6 @@ components:
           items:
             allOf:
               - $ref: "#/components/schemas/subcommittees"
-              - referralDate:
-                  type: string
-                  format: date
-                  example: 2024-03-07
         congress:
           type: integer
           example: 118
@@ -5736,10 +5726,10 @@ components:
         format:
           type: string
           example: PDF
-      url:
-        type: string
-        format: url
-        example: https://www.congress.gov/crs_external_products/R/PDF/R47175/R47175.1.pdf
+        url:
+          type: string
+          format: url
+          example: https://www.congress.gov/crs_external_products/R/PDF/R47175/R47175.1.pdf
     relatedMaterial:
       type: object
       properties:
@@ -5949,8 +5939,6 @@ components:
               example: Ex. G, 89th Congress, 1st Session
             parts:
               type: object
-            relatedDocs:
-              type: array
             resolutionText:
               type: string
               example: ""
@@ -6027,8 +6015,6 @@ components:
         name:
           type: string
           example: Foreign Relations Committee
-        subcommittees:
-          type: array
         systemCode:
           type: string
           example: ssfr00
@@ -7018,8 +7004,8 @@ components:
       schema:
         type: string
         enum:
-          - true
-          - false
+          - 'true'
+          - 'false'
     bioguideId:
       name: bioguideId
       in: path
@@ -7184,7 +7170,7 @@ components:
       name: year
       in: path
       description: The specified year of the bound Congressional record, for example 1990.
-      required: false
+      required: true
       schema:
         type: integer
     month:
@@ -7192,14 +7178,14 @@ components:
       in: path
       description: The specified month of the bound Congressional record, for example
         4 for April.
-      required: false
+      required: true
       schema:
         type: integer
     day:
       name: day
       in: path
       description: The specified day of the bound Congressional record, for example 18.
-      required: false
+      required: true
       schema:
         type: integer
     communicationType:
